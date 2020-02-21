@@ -4,7 +4,7 @@
 
 * User Requirements specification
   * [A1: Project presentation](A1)
-  * [A2: Actors and User stories](a02)
+  * [A2: Actors and User stories](A02)
   * [A3: User Interfaces Prototype](a03)
 * Database specification
   * [A4: Conceptual Data Model](a04)
