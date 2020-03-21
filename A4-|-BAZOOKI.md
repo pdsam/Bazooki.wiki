@@ -1,4 +1,4 @@
-# A4: Conceptual Data Model
+# A4: Conceptual Data Model | BAZOOKI
 
 **Bazooki** is a modern weaponry auction service that aims to disrupt how people buy/sell their weapons online.
 
